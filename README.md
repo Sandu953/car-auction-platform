@@ -7,6 +7,21 @@ The platform allows users to browse vehicles, participate in auctions, and recei
 
 ---
 
+## Project Repositories
+
+This project is split into multiple repositories:
+
+- **Frontend**  
+  https://github.com/Sandu953/licenta-frontend
+
+- **Backend**  
+  https://github.com/Sandu953/licenta-backend
+
+- **AI Recommendation Model**  
+  https://github.com/Sandu953/licenta-model
+
+---
+
 ## Features
 
 - Browse car listings and view detailed vehicle information
